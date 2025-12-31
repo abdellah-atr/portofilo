@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abdellah Atermal - Data Scientist & AI Developer</title>
+    <link rel="stylesheet" href="/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+    <button id="fsBtn" onclick="openFullscreen()">
+    <i class="fas fa-expand"></i>
+</button>
+<script>
+const fsBtn = document.getElementById("fsBtn");
+
+function openFullscreen() {
+  if (!document.fullscreenElement) {
+    document.documentElement.requestFullscreen().catch(err => {
+      console.error("Fullscreen error:", err);
+    });
+  }
+}
+
+document.addEventListener("fullscreenchange", () => {
+  fsBtn.style.display = document.fullscreenElement ? "none" : "block";
+});
+</script>
+
+    <!-- Navigation -->
+    <nav>
+        <div class="logo"><img src="logo.jpg" alt="logo" ></div>
+        <div class="nav-links">
+            <a href="#home">Accueil</a>
+            <a href="#skills">Compétences</a>
+            <a href="#projects">Projets</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1>Abdellah Atermal</h1>
+            <div class="subtitle">Data Scientist & AI Developer</div>
+            <div class="university">École Supérieure de Technologie d'Essaouira - Université Cadi Ayyad</div>
+            <p>Étudiant passionné de Data Science et AI moderne, maîtrisant Python, SQL/NoSQL, React et Next.js, désireux de développer ses compétences et de contribuer à des projets innovants.</p>
+            <div class="cta-buttons">
+                <a href="#projects" class="btn btn-primary">Voir Mes Projets</a>
+                <a href="#contact" class="btn btn-secondary">Me Contacter</a>
+            </div>
+        </div>
+        <div class="hero-image">
+            <img src="/ana.png" alt="Abdellah Atermal">
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="skills" id="skills">
+        <h2>Mes Compétences</h2>
+        <div class="skills-container">
+        <div class="skill-category">
+        <h3>🤖 Data Science & IA</h3>
+        <div class="carousel-container">
+        <div class="carousel-wrapper">
+        <div class="skill-slides" id="ds-slides">
+            <div class="skill-slide">
+                <div class="slide-icon">🐍</div>
+                <h4>Python</h4>
+                <p>Langage de programmation polyvalent utilisé pour l'analyse de données, l'automatisation et le développement d'IA.</p>
+            </div>
+            <div class="skill-slide">
+                <div class="slide-icon">🤖</div>
+                <h4>Machine Learning</h4>
+                <p>Permet aux systèmes d'apprendre automatiquement à partir de données sans programmation explicite.</p>
+            </div>
+            <div class="skill-slide">
+                <div class="slide-icon">🧠</div>
+                <h4>Deep Learning</h4>
+                <p>Utilise des réseaux de neurones artificiels profonds pour reconnaître des patterns complexes.</p>
+            </div>
+            <div class="skill-slide">
+                <div class="slide-icon">⛏️</div>
+                <h4>Data Mining</h4>
+                <p>Extraction de connaissances et de patterns utiles à partir de grandes quantités de données.</p>
+            </div>
+            <div class="skill-slide">
+                <div class="slide-icon">🧹</div>
+                <h4>Data Cleaning</h4>
+                <p>Nettoyage des données brutes pour éliminer les erreurs, doublons et incohérences.</p>
+            </div>
+            <div class="skill-slide">
+                <div class="slide-icon">📊</div>
+                <h4>Data Visualization</h4>
+                <p>Création de graphiques, tableaux de bord et visualisations interactives.</p>
+            </div>
+        </div>
+        </div>
+        </div>
+        </div>
+
+            <div class="skill-category">
+                <h3>💻 Développement Web</h3>
+                <div class="skill-slides">
+                    <div class="skill-slide">
+                        <div class="slide-icon">⚛️</div>
+                        <h4>React</h4>
+                        <p>Bibliothèque JavaScript pour créer des interfaces utilisateur interactives et réactives. Permet de construire des applications web modernes avec des composants réutilisables.</p>
+                    </div>
+                    <div class="skill-slide">
+                        <div class="slide-icon">▲</div>
+                        <h4>Next.js</h4>
+                        <p>Framework React pour le développement full-stack avec rendu côté serveur, routing optimisé et performance exceptionnelle pour les applications web modernes.</p>
+                    </div>
+                    <div class="skill-slide">
+                        <div class="slide-icon">🎸</div>
+                        <h4>Django</h4>
+                        <p>Framework Python robuste pour créer des applications web sécurisées et évolutives. Inclut l'ORM, l'authentification et un panneau d'administration intégré.</p>
+                    </div>
+                    <div class="skill-slide">
+                        <div class="slide-icon">🧪</div>
+                        <h4>Flask</h4>
+                        <p>Micro-framework Python léger et flexible pour développer des APIs REST et des applications web minimalistes avec contrôle total sur l'architecture.</p>
+                    </div>
+                    <div class="skill-slide">
+                        <div class="slide-icon">🎨</div>
+                        <h4>HTML/CSS</h4>
+                        <p>Technologies fondamentales pour structurer et styliser les pages web. Base essentielle pour créer des interfaces utilisateur attrayantes et accessibles.</p>
+                    </div>
+                    <div class="skill-slide">
+                        <div class="slide-icon">📜</div>
+                        <h4>JavaScript</h4>
+                        <p>Langage de programmation pour rendre les sites web interactifs et dynamiques. Permet la manipulation du DOM et la création d'expériences utilisateur riches.</p>
+                    </div>
+                    <div class="skill-slide">
+                        <div class="slide-icon">🐘</div>
+                        <h4>PHP</h4>
+                        <p>Langage de script côté serveur pour le développement web dynamique. Largement utilisé pour les systèmes de gestion de contenu et les applications web.</p>
+                    </div>
+                    <div class="skill-slide">
+                        <div class="slide-icon">🎯</div>
+                        <h4>Tailwind CSS</h4>
+                        <p>Framework CSS utility-first pour créer des designs personnalisés rapidement. Offre un contrôle précis sur le style sans quitter le HTML.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="skill-category">
+                <h3>🗄️ Bases de Données</h3>
+                <div class="skill-slides">
+                    <div class="skill-slide">
+                        <div class="slide-icon">🐬</div>
+                        <h4>MySQL</h4>
+                        <p>Système de gestion de base de données relationnelle open-source. Idéal pour les applications web avec des transactions rapides et une fiabilité éprouvée.</p>
+                    </div>
+                    <div class="skill-slide">
+                        <div class="slide-icon">🐘</div>
+                        <h4>PostgreSQL</h4>
+                        <p>Base de données relationnelle avancée avec support des types de données complexes et des fonctionnalités entreprise. Puissante pour les applications critiques.</p>
+                    </div>
+                    <div class="skill-slide">
+                        <div class="slide-icon">🍃</div>
+                        <h4>MongoDB</h4>
+                        <p>Base de données NoSQL orientée documents. Parfaite pour stocker des données flexibles et non structurées avec une scalabilité horizontale.</p>
+                    </div>
+                    <div class="skill-slide">
+                        <div class="slide-icon">📊</div>
+                        <h4>SQL</h4>
+                        <p>Langage de requête standardisé pour gérer et manipuler les bases de données relationnelles. Permet l'extraction, la mise à jour et l'analyse de données.</p>
+                    </div>
+                    <div class="skill-slide">
+                        <div class="slide-icon">🔄</div>
+                        <h4>NoSQL</h4>
+                        <p>Approche alternative aux bases de données pour gérer des volumes massifs de données non structurées avec flexibilité et performance.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="skill-category">
+                <h3>🌐 Réseaux & Sécurité</h3>
+                <div class="skill-slides">
+                    <div class="skill-slide">
+                        <div class="slide-icon">⚙️</div>
+                        <h4>Configuration Réseau</h4>
+                        <p>Mise en place et optimisation d'infrastructures réseau. Inclut la configuration de routeurs, switches et pare-feu pour assurer une connectivité fiable.</p>
+                    </div>
+                    <div class="skill-slide">
+                        <div class="slide-icon">🔒</div>
+                        <h4>Sécurité Informatique</h4>
+                        <p>Protection des systèmes et données contre les cybermenaces. Mise en œuvre de mesures de sécurité, cryptage et surveillance pour prévenir les attaques.</p>
+                    </div>
+                    <div class="skill-slide">
+                        <div class="slide-icon">📡</div>
+                        <h4>Protocoles Réseau</h4>
+                        <p>Maîtrise des protocoles TCP/IP, HTTP/HTTPS, DNS et autres standards de communication. Essentiel pour le diagnostic et l'optimisation réseau.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- LANGUES -->
+<div class="skill-category">
+    <h3>🗣️ Langues</h3>
+    <div class="skill-slides">
+        <div class="skill-slide">
+            <div class="slide-icon">ⵣ</div>
+            <h4>Amazigh (Tamazight)</h4>
+            <div class="language-level">
+                <span class="level-label">Niveau:</span>
+                <div class="level-bar">
+                    <div class="level-fill" style="width: 100%;"></div>
+                </div>
+                <span class="level-text">Langue Maternelle</span>
+            </div>
+        </div>
+        <div class="skill-slide">
+            <div class="slide-icon">🇲🇦</div>
+            <h4>Arabe</h4>
+            <div class="language-level">
+                <span class="level-label">Niveau:</span>
+                <div class="level-bar">
+                    <div class="level-fill" style="width: 100%;"></div>
+                </div>
+                <span class="level-text">Langue Maternelle</span>
+            </div>
+        </div>
+        <div class="skill-slide">
+            <div class="slide-icon">🇬🇧</div>
+            <h4>English</h4>
+            <div class="language-level">
+                <span class="level-label">Niveau:</span>
+                <div class="level-bar">
+                    <div class="level-fill" style="width: 40%;"></div>
+                </div>
+                <span class="level-text">Avancé (B1)</span>
+            </div>
+        </div>
+        <div class="skill-slide">
+            <div class="slide-icon">🇫🇷</div>
+            <h4>Français</h4>
+            <div class="language-level">
+                <span class="level-label">Niveau:</span>
+                <div class="level-bar">
+                    <div class="level-fill" style="width: 40%;"></div>
+                </div>
+                <span class="level-text">Courant (B1)</span>
+            </div>
+        </div>
+    </div>
+</div>
+        </div>
+    </section>
+
+<!-- Projects Section -->
+<section class="projects" id="projects">
+    <h2>Projets Réalisés</h2>
+    <div class="skill-slides">
+
+        <!-- Sign Language Translation App -->
+        <div class="skill-slide project-slide">
+            <div class="slide-icon" style="background: linear-gradient(135deg, #00c6ff 0%, #0072ff 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">🧠</div>
+            <h4>Application de Traduction de Langue des Signes</h4>
+            <p>
+                Application innovante similaire à Zoom qui traduit la langue des signes en texte et voix en temps réel. 
+                Utilise l'intelligence artificielle pour détecter les gestes et le streaming vidéo pour une communication accessible.
+            </p>
+            <div class="project-tech">
+                <strong>Technologies:</strong> Django, React, TensorFlow, WebRTC, MediaPipe
+            </div>
+            <div class="project-features">
+                <strong>Fonctionnalités clés:</strong>
+                <ul>
+                    <li>Détection gestuelle en temps réel</li>
+                    <li>Traduction instantanée texte/voix</li>
+                    <li>Streaming vidéo HD</li>
+                    <li>Interface intuitive type visio</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- E-commerce Platform -->
+        <div class="skill-slide project-slide">
+            <div class="slide-icon" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">🛒</div>
+            <h4>Plateforme e-Commerce Full-Stack</h4>
+            <p>
+                Plateforme de vente en ligne complète avec panneau d'administration avancé et interface publique moderne. 
+                Gestion complète des produits, des commandes et analytics en temps réel pour optimiser les ventes.
+            </p>
+            <div class="project-tech">
+                <strong>Technologies:</strong> Django REST, React, Next.js, TypeScript, WebSocket
+            </div>
+            <div class="project-features">
+                <strong>Fonctionnalités clés:</strong>
+                <ul>
+                    <li>Gestion produits & inventaire</li>
+                    <li>Système de paiement sécurisé</li>
+                    <li>Dashboard analytics temps réel</li>
+                    <li>Panel admin complet</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Delivery Dashboard -->
+        <div class="skill-slide project-slide">
+            <div class="slide-icon" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">🚚</div>
+            <h4>Dashboard de Gestion de Livraison</h4>
+            <p>
+                Solution professionnelle pour entreprises de transport gérant commandes, chauffeurs et expéditions. 
+                Automatisation complète avec génération de documents et suivi GPS en temps réel pour optimiser les livraisons.
+            </p>
+            <div class="project-tech">
+                <strong>Technologies:</strong> React, Django, WebSocket, ReportLab
+            </div>
+            <div class="project-features">
+                <strong>Fonctionnalités clés:</strong>
+                <ul>
+                    <li>Gestion flottes & chauffeurs</li>
+                    <li>Génération étiquettes PDF auto</li>
+                    <li>Suivi livraisons temps réel</li>
+                    <li>Rapports et statistiques</li>
+                </ul>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+
+<section class="contact" id="contact">
+    <h2>Contact</h2>
+
+    <div class="social-links">
+        <!-- Instagram -->
+        <a href="https://www.instagram.com/your_username" title="Instagram" target="_blank">
+            <i class="fab fa-instagram"></i>
+        </a>
+
+        <!-- Facebook -->
+        <a href="https://www.facebook.com/your_username" title="Facebook" target="_blank">
+            <i class="fab fa-facebook-f"></i>
+        </a>
+
+        <!-- WhatsApp -->
+        <a href="https://wa.me/212600000000" title="WhatsApp" target="_blank">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+
+        <!-- Email -->
+        <a href="mailto:your.email@example.com" title="Email">
+            <i class="fas fa-envelope"></i>
+        </a>
+        <!-- LinkedIn -->
+    <a href="https://www.linkedin.com/in/abdellah-atr-4a07172bb/" title="LinkedIn" target="_blank">
+        <i class="fab fa-linkedin-in"></i>
+    </a>
+
+
+    </div>
+</section>
+
+
+    <script>
+
+
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                }
+            });
+        });
+
+        function createParticles() {
+            const hero = document.querySelector('.hero');
+            for (let i = 0; i < 20; i++) {
+                const particle = document.createElement('div');
+                particle.className = 'particle';
+                particle.style.left = Math.random() * 100 + '%';
+                particle.style.top = Math.random() * 100 + '%';
+                particle.style.animationDelay = Math.random() * 4 + 's';
+                particle.style.animationDuration = (Math.random() * 3 + 3) + 's';
+                hero.appendChild(particle);
+            }
+        }
+
+        createParticles();
+
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -100px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.skill-category, .project-card, .languages').forEach(el => {
+            el.style.opacity = '0';
+            el.style.transform = 'translateY(30px)';
+            el.style.transition = 'all 0.6s ease';
+            observer.observe(el);
+        });
+
+        document.addEventListener('mousemove', (e) => {
+            const particles = document.querySelectorAll('.particle');
+            const x = e.clientX / window.innerWidth;
+            const y = e.clientY / window.innerHeight;
+            
+            particles.forEach((particle, index) => {
+                const speed = (index % 3 + 1) * 10;
+                particle.style.transform = `translate(${x * speed}px, ${y * speed}px)`;
+            });
+        });
+    </script>
+</body>
+</html>
